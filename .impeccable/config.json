@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "site/**/*.html"
+        ],
+        "createdAt": "2026-12-09T10:04:20.365Z",
+        "reason": "user confirmed auto-scroll for the product card row and asked to match agriplast.co.in's auto-scrolling testimonials; ticker strip removed; both pause on hover and stop under reduced motion"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "site/**/*.html"
+        ],
+        "createdAt": "2026-12-09T10:04:20.382Z",
+        "reason": "user confirmed: picked the 'deep green, cream, earth tones' palette option on 2026-12-09"
+      }
+    ]
+  }
+}

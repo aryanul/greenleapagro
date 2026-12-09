@@ -183,7 +183,7 @@
   // lightbox
   const lb = $('.lb');
   if (lb) {
-    const img = $('img', lb);
+    const img = lb.appendChild(document.createElement('img'));
     $$('[data-lb]').forEach((a) => a.addEventListener('click', (e) => {
       e.preventDefault(); img.src = a.href; img.alt = $('img', a)?.alt || ''; lb.classList.add('open'); $('button', lb).focus();
     }));

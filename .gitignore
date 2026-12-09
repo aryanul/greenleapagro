@@ -5,3 +5,5 @@ _pages.txt
 _products.txt
 .DS_Store
 __pycache__/
+.impeccable/hook.cache.json
+.impeccable/config.local.json

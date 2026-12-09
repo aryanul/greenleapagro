@@ -219,7 +219,6 @@ def mcard(p):
 
 
 def home():
-    ticker = ''.join(f'<span>{E(BY[s]["name"])}</span>' for s in ORDER) * 2
     slides = ''.join(f'<div class="slide{" on" if i == 0 else ""}"><{"h1" if i == 0 else "p"} class="h1">{h}</{"h1" if i == 0 else "p"}><p class="hero__sub">{sub}</p></div>' for i, (h, sub) in enumerate(SLIDES))
     dots = ''.join(f'<button type="button" aria-label="Show headline {i + 1}"></button>' for i in range(len(SLIDES)))
     arrows = f'<div class="arrows"><button type="button" aria-label="Previous">{ICON["arrow"]}</button><button type="button" aria-label="Next">{ICON["arrow"]}</button></div>'
@@ -235,7 +234,6 @@ def home():
 <div class="rv" data-a="left"><span class="eyebrow">What we supply</span><h2 id="sol-h">Solutions for every <em>stage of the crop.</em></h2><p class="lede" style="font-size:1rem">Nineteen product lines, specified to work together.</p><a class="btn btn--green" href="products.html">Explore all products {ICON["arrow"]}</a>{arrows}</div>
 <div class="track" tabindex="0" aria-label="Products">{"".join(scard(BY[s]) for s in ORDER)}</div></div></section>
 
-<div class="ticker" aria-hidden="true"><div class="ticker__track">{ticker}</div></div>
 
 <section class="section"><div class="wrap intro">
 <div class="rv" data-a="left"><span class="eyebrow">Who we are</span><h2>We build the sky <em>over your crop.</em></h2>
@@ -354,7 +352,7 @@ def product(p):
 <div class="btn-row" style="margin-top:2rem"><a class="btn btn--primary" href="#enquiry">Request a quote {ICON["arrow"]}</a><a class="btn btn--ghost" href="https://wa.me/{WA}?text={E("Hello GreenLeap, I'd like a quote for " + p["name"])}" target="_blank" rel="noopener">{ICON["wa"]} WhatsApp</a></div>
 <div class="facts">{facts}</div></div></section>
 <nav class="pnav" aria-label="On this page"><div class="wrap"><ul>{"".join(f'<li><a href="#{i}">{l}</a></li>' for i, l in nav)}</ul></div></nav>
-{"".join(sec)}<div class="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button type="button" aria-label="Close">&times;</button><img alt=""></div>'''
+{"".join(sec)}<div class="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button type="button" aria-label="Close">&times;</button></div>'''
     page(f'products/{s}.html', p['title'] + ' | GreenLeap', p['desc'] or p['lede'], body, solid=False, image=hero_img)
 
 
@@ -447,7 +445,7 @@ def gallery_page():
 <figure class="ind rv" style="min-height:420px;margin:0"><video data-bg autoplay muted loop playsinline preload="none" poster="{{r}}assets/video/site-walkthrough.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2" aria-label="Walkthrough inside a working polyhouse"><source src="{{r}}assets/video/site-walkthrough.mp4" type="video/mp4"></video><div><h3>Inside a working polyhouse</h3><p>Brinjal on grow-bag culture, under insect net and fogging.</p></div></figure>
 <figure class="ind rv" style="min-height:420px;margin:0"><video data-bg autoplay muted loop playsinline preload="none" poster="{{r}}assets/video/seedlings.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2" aria-hidden="true"><source src="{{r}}assets/video/seedlings.mp4" type="video/mp4"></video><div><h3>Where the crop starts</h3><p>Plug trays and buffered cocopeat.</p></div></figure></div></div></section>
 <section class="section" style="padding-top:0"><div class="wrap"><div class="filters" data-filter-group=".gal a" role="group" aria-label="Filter gallery">{pill}</div><div class="gal">{gal}</div></div></section>
-<div class="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button type="button" aria-label="Close">&times;</button><img alt=""></div>{cta('Something here look like <em>your problem?</em>')}'''
+<div class="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button type="button" aria-label="Close">&times;</button></div>{cta('Something here look like <em>your problem?</em>')}'''
     page('gallery.html', 'Gallery | Polyhouses & Products in the Field | GreenLeap', 'Photos of GreenLeap polyhouses, shade-net houses and products installed on farms and nurseries.', body, 'gallery.html')
 
 
